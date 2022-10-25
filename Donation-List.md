@@ -5,6 +5,11 @@
 </thead>
 <tbody>
 <tr>
+<td>Julius</td>
+<td>&yen;100</td>
+<td>赞赏码</td>
+</tr>
+<tr>
 <td>猫二厶</td>
 <td>&yen;50</td>
 <td>求出个完整教程视频啊</td>
