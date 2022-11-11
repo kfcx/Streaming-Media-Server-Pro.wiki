@@ -5,6 +5,11 @@
 </thead>
 <tbody>
 <tr>
+<td>狼五</td>
+<td>&yen;50</td>
+<td>加油</td>
+</tr>
+<tr>
 <td>Julius</td>
 <td>&yen;100</td>
 <td>赞赏码</td>
