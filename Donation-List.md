@@ -7,7 +7,7 @@
 <tr>
 <td>Mr Charles</td>
 <td>&yen;100</td>
-<td></td>
+<td>感謝您辛勞的付出！！</td>
 </tr>
 <tr>
 <td>萌爱</td>
