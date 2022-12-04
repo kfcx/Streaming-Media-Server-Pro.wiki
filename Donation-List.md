@@ -7,7 +7,7 @@
 <tr>
 <td>n*c</td>
 <td>&yen;50</td>
-<td>求修复</td>
+<td></td>
 </tr>
 <tr>
 <td>Mr Charles</td>
