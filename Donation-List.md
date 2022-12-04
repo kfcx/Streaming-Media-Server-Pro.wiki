@@ -5,6 +5,11 @@
 </thead>
 <tbody>
 <tr>
+<td>n*c</td>
+<td>&yen;50</td>
+<td>求修复</td>
+</tr>
+<tr>
 <td>Mr Charles</td>
 <td>&yen;100</td>
 <td>感謝您辛勞的付出！！</td>
