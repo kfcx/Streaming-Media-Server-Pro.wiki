@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td>Mr.Lai</td>
-<td>&yen;5+设施支持</td>
+<td>&yen;5</td>
 <td>求破解mytv super</td>
 </tr>
 </tbody>
